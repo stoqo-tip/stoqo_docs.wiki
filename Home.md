@@ -1,4 +1,5 @@
 # STOQO
+<img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/5c3e1814-f82c-4e3b-8322-a11ff76cf0a5" />
 
 Bienvenido/a a la wiki de **STOQO**, un proyecto orientado a la gestión inteligente de stock doméstico y la predicción de consumo.
 
